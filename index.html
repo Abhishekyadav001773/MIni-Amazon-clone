@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mini Amazon Clone — 5 Product Slider</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="Style.css">
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div class="logo">YADAV</div>
+        <div>
+          <h1>Mini Amazon Clone</h1>
+          <p class="lead">5-slide product carousel — clothing examples, multiple price formats</p>
+        </div>
+      </div>
+      <div class="lead">Free demo • Beautiful HTML + CSS + small JS</div>
+    </header>
+
+    <div class="slider" id="slider">
+      <div class="slides" id="slides">
+
+        <!-- Slide 1 -->
+        <article class="slide" data-index="0">
+          <div class="info">
+            <div class="breadcrumb">Men • Clothing • Jackets</div>
+            <h2 class="title">Classic Quilted Winter Jacket</h2>
+            <p class="desc">Warm, lightweight, water-resistant quilted jacket. Perfect for daily wear and travel. Tailored fit with zip pockets.</p>
+
+            <div class="prices">
+              <div class="price-row">
+                <div class="old">₹4,499</div>
+                <div class="new">₹2,999</div>
+                <div class="badge">33% OFF</div>
+              </div>
+
+              <div class="price-grid">
+                <div class="price-card">
+                  <strong>EMI</strong>
+                  <small>₹250 / month for 12 months</small>
+                </div>
+                <div class="price-card">
+                  <strong>USD</strong>
+                  <small>$36.00 (approx)</small>
+                </div>
+                <div class="price-card">
+                  <strong>Deal Price</strong>
+                  <small>Includes free shipping</small>
+                </div>
+                <div class="price-card">
+                  <strong>Per Unit</strong>
+                  <small>₹2,999 each</small>
+                </div>
+              </div>
+
+            </div>
+
+            <div class="actions">
+              <button class="btn btn-primary">Add to Cart — ₹2,999</button>
+              <button class="btn btn-ghost">Wishlist</button>
+            </div>
+          </div>
+
+          <aside class="image-card">
+            <img class="product-img" src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=1" alt="Quilted Jacket">
+            <div class="swatches">
+              <span class="swatch" style="background:#2b6cb0"></span>
+              <span class="swatch" style="background:#1f2937"></span>
+              <span class="swatch" style="background:#9b5de5"></span>
+            </div>
+          </aside>
+        </article>
+
+        <!-- Slide 2 -->
+        <article class="slide" data-index="1">
+          <div class="info">
+            <div class="breadcrumb">Women • Dresses</div>
+            <h2 class="title">Floral Midi Dress</h2>
+            <p class="desc">Elegant midi dress with breathable fabric and flowy silhouette. Day-to-night look with comfortable fit.</p>
+
+            <div class="prices">
+              <div class="price-row">
+                <div class="old">₹2,199</div>
+                <div class="new">₹1,499</div>
+                <div class="badge">31% OFF</div>
+              </div>
+
+              <div class="price-grid">
+                <div class="price-card"><strong>EMI</strong><small>₹125 / month for 12 months</small></div>
+                <div class="price-card"><strong>USD</strong><small>$18.00 (approx)</small></div>
+                <div class="price-card"><strong>Member Price</strong><small>₹1,349 with Prime</small></div>
+                <div class="price-card"><strong>Per Unit</strong><small>₹1,499 each</small></div>
+              </div>
+
+            </div>
+
+            <div class="actions">
+              <button class="btn btn-primary">Buy Now — ₹1,499</button>
+              <button class="btn btn-ghost">Compare</button>
+            </div>
+          </div>
+
+          <aside class="image-card">
+            <img class="product-img" src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=2" alt="Floral Dress">
+            <div class="swatches"><span class="swatch" style="background:#f5c6aa"></span><span class="swatch" style="background:#7f5af0"></span></div>
+          </aside>
+        </article>
+
+        <!-- Slide 3 -->
+        <article class="slide" data-index="2">
+          <div class="info">
+            <div class="breadcrumb">Unisex • T-Shirts</div>
+            <h2 class="title">Organic Cotton Crewneck Tee</h2>
+            <p class="desc">Soft organic cotton tee with breathable fabric and reinforced stitching. Timeless essential for every wardrobe.</p>
+
+            <div class="prices">
+              <div class="price-row">
+                <div class="old">₹999</div>
+                <div class="new">₹699</div>
+                <div class="badge">30% OFF</div>
+              </div>
+
+              <div class="price-grid">
+                <div class="price-card"><strong>Bulk Price</strong><small>Buy 3+ → ₹629 each</small></div>
+                <div class="price-card"><strong>USD</strong><small>$8.50 (approx)</small></div>
+                <div class="price-card"><strong>EMI</strong><small>₹60 / month for 12 months</small></div>
+                <div class="price-card"><strong>Per Unit</strong><small>₹699 each</small></div>
+              </div>
+
+            </div>
+
+            <div class="actions">
+              <button class="btn btn-primary">Add to Cart — ₹699</button>
+              <button class="btn btn-ghost">Size Guide</button>
+            </div>
+          </div>
+
+          <aside class="image-card">
+            <img class="product-img" src="https://images.unsplash.com/photo-1520975621544-3f2d8c4af1b0?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=3" alt="Cotton Tee">
+            <div class="swatches"><span class="swatch" style="background:#ffffff;border:1px solid #ddd"></span><span class="swatch" style="background:#111827"></span></div>
+          </aside>
+        </article>
+
+        <!-- Slide 4 -->
+        <article class="slide" data-index="3">
+          <div class="info">
+            <div class="breadcrumb">Kids • Outerwear</div>
+            <h2 class="title">Kids Hooded Raincoat</h2>
+            <p class="desc">Lightweight waterproof raincoat with reflective trims for safety. Easy-to-clean with adjustable hood.</p>
+
+            <div class="prices">
+              <div class="price-row">
+                <div class="old">₹1,599</div>
+                <div class="new">₹1,199</div>
+                <div class="badge">25% OFF</div>
+              </div>
+
+              <div class="price-grid">
+                <div class="price-card"><strong>EMI</strong><small>₹105 / month for 12 months</small></div>
+                <div class="price-card"><strong>USD</strong><small>$14.50 (approx)</small></div>
+                <div class="price-card"><strong>Pack</strong><small>2-pack → ₹2,099</small></div>
+                <div class="price-card"><strong>Per Unit</strong><small>₹1,199 each</small></div>
+              </div>
+
+            </div>
+
+            <div class="actions">
+              <button class="btn btn-primary">Add to Cart — ₹1,199</button>
+              <button class="btn btn-ghost">Gift Option</button>
+            </div>
+          </div>
+
+          <aside class="image-card">
+            <img class="product-img" src="https://images.unsplash.com/photo-1514996937319-344454492b37?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=4" alt="Kids Raincoat">
+            <div class="swatches"><span class="swatch" style="background:#ffb703"></span><span class="swatch" style="background:#2a9d8f"></span></div>
+          </aside>
+        </article>
+
+        <!-- Slide 5 -->
+        <article class="slide" data-index="4">
+          <div class="info">
+            <div class="breadcrumb">Accessories • Bags</div>
+            <h2 class="title">Canvas Tote Bag</h2>
+            <p class="desc">Durable canvas tote with reinforced handles and interior pocket. Eco-friendly and machine washable.</p>
+
+            <div class="prices">
+              <div class="price-row">
+                <div class="old">₹1,299</div>
+                <div class="new">₹799</div>
+                <div class="badge">38% OFF</div>
+              </div>
+
+              <div class="price-grid">
+                <div class="price-card"><strong>Bulk</strong><small>Buy 5+ → ₹699 each</small></div>
+                <div class="price-card"><strong>USD</strong><small>$9.50 (approx)</small></div>
+                <div class="price-card"><strong>Member Price</strong><small>₹749 with Prime</small></div>
+                <div class="price-card"><strong>Per Unit</strong><small>₹799 each</small></div>
+              </div>
+
+            </div>
+
+            <div class="actions">
+              <button class="btn btn-primary">Add to Cart — ₹799</button>
+              <button class="btn btn-ghost">Share</button>
+            </div>
+          </div>
+
+          <aside class="image-card">
+            <img class="product-img" src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=5" alt="Canvas Tote">
+            <div class="swatches"><span class="swatch" style="background:#e6e6e6;border:1px solid #ccc"></span><span class="swatch" style="background:#2b2b2b"></span></div>
+          </aside>
+        </article>
+
+      </div>
+
+      <div class="controls">
+        <div class="nav-left">
+          <button class="nav-btn" id="prev">◀</button>
+        </div>
+        <div class="dots" id="dots"></div>
+        <div class="nav-right">
+          <button class="nav-btn" id="next">▶</button>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+  <script>
+    // Simple slider logic
+    const slidesEl = document.getElementById('slides');
+    const slides = document.querySelectorAll('.slide');
+    const dotsEl = document.getElementById('dots');
+    const prevBtn = document.getElementById('prev');
+    const nextBtn = document.getElementById('next');
+    let current = 0;
+
+    function update(){
+      slidesEl.style.transform = `translateX(-${current * 100}%)`;
+      document.querySelectorAll('.dot').forEach((d,i)=> d.classList.toggle('active', i===current));
+    }
+
+    // Build dots
+    slides.forEach((s,i)=>{
+      const d = document.createElement('div'); d.className='dot'; if(i===0) d.classList.add('active'); d.addEventListener('click', ()=>{current=i; update()}); dotsEl.appendChild(d);
+    });
+
+    prevBtn.addEventListener('click', ()=>{ current = (current-1 + slides.length) % slides.length; update(); });
+    nextBtn.addEventListener('click', ()=>{ current = (current+1) % slides.length; update(); });
+
+    // keyboard support
+    window.addEventListener('keydown', (e)=>{ if(e.key === 'ArrowLeft') prevBtn.click(); if(e.key === 'ArrowRight') nextBtn.click(); });
+
+    // auto-play (gentle)
+    let autoplay = setInterval(()=>{ current = (current+1) % slides.length; update(); }, 5000);
+    // Pause on hover
+    const slider = document.getElementById('slider');
+    slider.addEventListener('mouseenter', ()=> clearInterval(autoplay));
+    slider.addEventListener('mouseleave', ()=> autoplay = setInterval(()=>{ current = (current+1) % slides.length; update(); }, 5000));
+  </script>
+
+  
+</body>
+</html>
